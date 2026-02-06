@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://streamx-theta.vercel.app/sitemap.xml   # agar sitemap banaoge to update kar dena
+Disallow: /private/   # agar koi private path block karna ho

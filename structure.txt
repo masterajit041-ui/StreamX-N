@@ -1,0 +1,22 @@
+StreamX-New/                  ← yeh root Vercel ko dikhega
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/           ← shared UI pieces
+│   ├── features/             ← yahan se bada growth hoga
+│   │   ├── auth/
+│   │   ├── dashboard/
+│   │   ├── storage/
+│   │   └── ... (baad mein instances, billing, etc.)
+│   ├── services/
+│   ├── hooks/
+│   ├── lib/
+│   ├── types/
+│   ├── App.tsx
+│   ├── main.tsx
+│   └── index.css
+├── index.html                ← must be here
+├── vite.config.ts
+├── tailwind.config.js
+├── package.json
+└── vercel.json               ← routing fix ke liye (niche code)
